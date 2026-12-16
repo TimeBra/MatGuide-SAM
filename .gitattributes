@@ -1,0 +1,6 @@
+*.pt binary
+*.safetensors binary
+*.png binary
+*.jpg binary
+*.py text eol=lf
+*.md text eol=lf

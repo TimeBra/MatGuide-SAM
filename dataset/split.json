@@ -1,0 +1,278 @@
+{
+  "seed": 42,
+  "policy": "foreground-ratio-stratified fixed holdout",
+  "train": [
+    {
+      "index": 0,
+      "image": "056-02.jpg",
+      "foreground_ratio": 0.634521484375
+    },
+    {
+      "index": 1,
+      "image": "056-03.jpg",
+      "foreground_ratio": 0.6996421813964844
+    },
+    {
+      "index": 2,
+      "image": "1-01.jpg",
+      "foreground_ratio": 0.6611518859863281
+    },
+    {
+      "index": 3,
+      "image": "1A - 02.jpg",
+      "foreground_ratio": 0.3608589172363281
+    },
+    {
+      "index": 4,
+      "image": "2-1-1-02.jpg",
+      "foreground_ratio": 0.117950439453125
+    },
+    {
+      "index": 6,
+      "image": "2506D08-01-ii-005.jpg",
+      "foreground_ratio": 0.72552490234375
+    },
+    {
+      "index": 7,
+      "image": "2507D05-10-ii-006.jpg",
+      "foreground_ratio": 0.6633033752441406
+    },
+    {
+      "index": 8,
+      "image": "2509D10-10-ii-006.jpg",
+      "foreground_ratio": 0.6846122741699219
+    },
+    {
+      "index": 9,
+      "image": "2510-D02-10-iii-003.jpg",
+      "foreground_ratio": 0.68896484375
+    },
+    {
+      "index": 10,
+      "image": "3-1-1-04.jpg",
+      "foreground_ratio": 0.2798652648925781
+    },
+    {
+      "index": 11,
+      "image": "45kx_SE_15kV-etched_0.jpg",
+      "foreground_ratio": 0.4953765869140625
+    },
+    {
+      "index": 12,
+      "image": "A - 01.jpg",
+      "foreground_ratio": 0.34970855712890625
+    },
+    {
+      "index": 13,
+      "image": "A-gan--02.jpg",
+      "foreground_ratio": 0.4319877624511719
+    },
+    {
+      "index": 14,
+      "image": "A-gan--03.jpg",
+      "foreground_ratio": 0.4375801086425781
+    },
+    {
+      "index": 15,
+      "image": "A-jian-10.jpg",
+      "foreground_ratio": 0.49265289306640625
+    },
+    {
+      "index": 16,
+      "image": "A-jian-12.jpg",
+      "foreground_ratio": 0.6060218811035156
+    },
+    {
+      "index": 17,
+      "image": "B-01.jpg",
+      "foreground_ratio": 0.35846710205078125
+    },
+    {
+      "index": 18,
+      "image": "B-03.jpg",
+      "foreground_ratio": 0.3429450988769531
+    },
+    {
+      "index": 19,
+      "image": "C-jian-11.jpg",
+      "foreground_ratio": 0.48419952392578125
+    },
+    {
+      "index": 20,
+      "image": "D-JIAN--04.jpg",
+      "foreground_ratio": 0.48097991943359375
+    },
+    {
+      "index": 22,
+      "image": "D-gan-07.jpg",
+      "foreground_ratio": 0.4842262268066406
+    },
+    {
+      "index": 23,
+      "image": "D03-12-III-03.jpg",
+      "foreground_ratio": 0.5553741455078125
+    },
+    {
+      "index": 24,
+      "image": "D06-10-III-03.jpg",
+      "foreground_ratio": 0.5509529113769531
+    },
+    {
+      "index": 27,
+      "image": "DUAN-03.jpg",
+      "foreground_ratio": 0.34255218505859375
+    },
+    {
+      "index": 28,
+      "image": "I - 02.jpg",
+      "foreground_ratio": 0.4982872009277344
+    },
+    {
+      "index": 30,
+      "image": "SE_15kv_50kx_precip - untested-2_0.jpg",
+      "foreground_ratio": 0.5069541931152344
+    },
+    {
+      "index": 32,
+      "image": "jt-c-19.jpg",
+      "foreground_ratio": 0.5901679992675781
+    },
+    {
+      "index": 33,
+      "image": "jt-cBB-15.jpg",
+      "foreground_ratio": 0.5728530883789062
+    },
+    {
+      "index": 34,
+      "image": "jt-cb-11.jpg",
+      "foreground_ratio": 0.42414093017578125
+    },
+    {
+      "index": 35,
+      "image": "jt-cb-13.jpg",
+      "foreground_ratio": 0.4024505615234375
+    },
+    {
+      "index": 36,
+      "image": "lshr_15kx_3kv_0.jpg",
+      "foreground_ratio": 0.5412559509277344
+    },
+    {
+      "index": 38,
+      "image": "nei an zhuang -04.jpg",
+      "foreground_ratio": 0.2831993103027344
+    },
+    {
+      "index": 39,
+      "image": "nei liu bi -04.jpg",
+      "foreground_ratio": 0.44283294677734375
+    },
+    {
+      "index": 42,
+      "image": "spot1_0d_1.jpg",
+      "foreground_ratio": 0.5197601318359375
+    },
+    {
+      "index": 43,
+      "image": "spot1_180d_5.jpg",
+      "foreground_ratio": 0.5382652282714844
+    },
+    {
+      "index": 44,
+      "image": "spot1_180d_6.jpg",
+      "foreground_ratio": 0.49799346923828125
+    },
+    {
+      "index": 45,
+      "image": "twof-065-6_01.jpg",
+      "foreground_ratio": 0.5566177368164062
+    },
+    {
+      "index": 46,
+      "image": "twof-065-6_03.jpg",
+      "foreground_ratio": 0.5245742797851562
+    },
+    {
+      "index": 47,
+      "image": "twof-065-6_05.jpg",
+      "foreground_ratio": 0.5412521362304688
+    },
+    {
+      "index": 48,
+      "image": "twof-065-9_02.jpg",
+      "foreground_ratio": 0.48766326904296875
+    },
+    {
+      "index": 49,
+      "image": "twof-065-9_04.jpg",
+      "foreground_ratio": 0.5872611999511719
+    },
+    {
+      "index": 51,
+      "image": "xiii-xia - 06.jpg",
+      "foreground_ratio": 0.4435577392578125
+    },
+    {
+      "index": 52,
+      "image": "ye shen -01.jpg",
+      "foreground_ratio": 0.3078422546386719
+    }
+  ],
+  "validation": [
+    {
+      "index": 5,
+      "image": "2401407-4-04.jpg",
+      "foreground_ratio": 0.111297607421875
+    },
+    {
+      "index": 21,
+      "image": "D-gan-03.jpg",
+      "foreground_ratio": 0.5091171264648438
+    },
+    {
+      "index": 25,
+      "image": "DJ1-02.jpg",
+      "foreground_ratio": 0.6856040954589844
+    },
+    {
+      "index": 26,
+      "image": "DJ1-04.jpg",
+      "foreground_ratio": 0.8029403686523438
+    },
+    {
+      "index": 29,
+      "image": "II - 01.jpg",
+      "foreground_ratio": 0.4072761535644531
+    },
+    {
+      "index": 31,
+      "image": "jt-08.jpg",
+      "foreground_ratio": 0.4382057189941406
+    },
+    {
+      "index": 37,
+      "image": "me3_15kx_3kv_2.jpg",
+      "foreground_ratio": 0.48419952392578125
+    },
+    {
+      "index": 40,
+      "image": "pt2_15kx_3kv_7.jpg",
+      "foreground_ratio": 0.4956321716308594
+    },
+    {
+      "index": 41,
+      "image": "spot1_0d_0.jpg",
+      "foreground_ratio": 0.5609588623046875
+    },
+    {
+      "index": 50,
+      "image": "twof-065-9_06.jpg",
+      "foreground_ratio": 0.5594444274902344
+    },
+    {
+      "index": 53,
+      "image": "ye shen -02.jpg",
+      "foreground_ratio": 0.33457183837890625
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+*.pth
+*.ckpt
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.idea/
+.vscode/
+.venv/
+.DS_Store
+Thumbs.db
+runs/
+outputs/
